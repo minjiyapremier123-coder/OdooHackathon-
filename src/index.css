@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+
+  /* Force light and dark modes to align with the technical dark theme */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #e2e8f0;
+  --color-slate-200: #cbd5e1;
+  --color-slate-300: #94a3b8;
+  --color-slate-400: #64748b;
+  --color-slate-500: #475569;
+  --color-slate-600: #334155;
+  --color-slate-700: #1c212b; /* Deep Slate table/header color */
+  --color-slate-800: #1e293b; /* Technical borders */
+  --color-slate-900: #161920; /* Card backgrounds #161920 */
+  --color-slate-950: #0a0c10; /* Core dark background #0a0c10 */
+  
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+    background-color: #0a0c10;
+    color: #e2e8f0;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+
+  /* Make tables look techy */
+  th {
+    @apply font-mono text-[10px] tracking-wider uppercase text-slate-400 font-semibold;
+  }
+}
+
+/* Custom scrollbar matching dark slate tech theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0c10;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Glowing tech badges */
+.tech-glow-emerald {
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.15);
+}
+.tech-glow-blue {
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.15);
+}
+.tech-glow-amber {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.15);
+}
+.tech-glow-rose {
+  box-shadow: 0 0 12px rgba(244, 63, 94, 0.15);
+}
